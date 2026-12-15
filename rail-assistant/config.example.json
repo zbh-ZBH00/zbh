@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "provider": "local",
+  "timeoutMs": 30000,
+  "llm": {
+    "protocol": "chat-completions",
+    "endpoint": "",
+    "model": "",
+    "apiKey": "",
+    "jsonMode": true
+  },
+  "jev": {
+    "protocol": "decision-v1",
+    "endpoint": "",
+    "apiKey": ""
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "rail-assistant-local",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows 本地 12306 购票助手",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/main.js",
+    "test": "npm run build && tsx --test tests/*.test.ts",
+    "test:browser": "tsx --test tests/browser.test.ts",
+    "verify:official": "tsx scripts/inspect-official.ts",
+    "verify:adapter": "tsx scripts/verify-adapter-query.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.1",
+    "12306-mcp": "0.3.10",
+    "playwright": "1.58.2"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "mcp-http-server": {
+      "@modelcontextprotocol/sdk": "1.30.1"
+    },
+    "esbuild": "0.28.1"
+  }
+}
